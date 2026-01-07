@@ -1,0 +1,10 @@
+{
+  "listenPort": 10102,
+  "bouyomiPort": 55544,
+  "avisSpeechPort": 10101,
+  "replaceTagDicPath": "C:\\BouyomiChan\\ReplaceTag.dic",
+  "replaceTagRegexDicPath": "C:\\BouyomiChan\\ReplaceTagRegex.dic",
+  "replaceStudyDicPath": "C:\\BouyomiChan\\ReplaceStudy.dic",
+  "replaceWordDicPath": "C:\\BouyomiChan\\ReplaceWord.dic",
+  "replaceWordRegexDicPath": "C:\\BouyomiChan\\ReplaceWordRegex.dic"
+}

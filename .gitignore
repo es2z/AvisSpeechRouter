@@ -1,0 +1,66 @@
+# ビルド出力
+bin/
+obj/
+publish/
+
+# NuGet パッケージ
+*.nupkg
+.nuget/
+
+# ユーザー固有の設定
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.vsidx
+*.lock.json
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# ビルド結果
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Native AOT 出力
+native/
+
+# テスト結果
+[Tt]est[Rr]esult*/
+*.trx
+*.Coverage
+*.coveragexml
+
+# ローカル設定ファイル（テンプレートは含める）
+settings.json
+!settings.json.example
+
+# OS 生成ファイル
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Windows イメージキャッシュ
+$RECYCLE.BIN/
+
+# ログファイル
+*.log
